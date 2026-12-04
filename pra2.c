@@ -3,6 +3,14 @@
 /* make a program in which the total numbers of days are given and you need to cunvert 
 that in perfect no of days ,year and month.*/
 
+/*Name = HETKUMAR MAHESHBHAI PATEL; 
+  Class = F;
+  Division = F2;
+  Roll No = 110
+*/
+
+// this program made by het patel
+
 int main()
 
 {

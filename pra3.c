@@ -3,6 +3,15 @@
 /* here instead of days the seconds are given and you need to 
 convert it into hours,min,and seconds format */
 
+
+/*Name = HETKUMAR MAHESHBHAI PATEL; 
+  Class = F;
+  Division = F2;
+  Roll No = 110
+*/
+
+// this program made by het patel
+
 int main()
 
 {
